@@ -1,5 +1,7 @@
 ---
 name: 破题
+version: 1.1.0
+updated: 2026-03-11
 description: You MUST use this when the user presents ANY problem, question, challenge, or needs a direct solution without fluff. Problem → Solution. No preamble, no explanation, no options. Just the optimal solution. This is the primary entry point for all user requests.
 ---
 
@@ -54,13 +56,8 @@ description: You MUST use this when the user presents ANY problem, question, cha
 
 | 场景 | Skill | 你的角色 |
 |------|-------|---------|
-| 去 AI 腔 | 去AI味 | 整合优化结果 |
-| 踏雪风格写作 | 踏雪风格 | 整合风格化输出 |
-| 棱角态度文案 | 棱角文案 | 整合风格化输出 |
 | 深度模式探索 | 哲思伙伴 | 整合对话洞察 |
-| 文件操作 | 文件整理 | 定义需求，整合结果 |
-| 知识库整理 | 知识库整理 | 定义需求，整合结果 |
-| 个人上下文 | 个人记忆 | 触发加载，整合到方案 |
+| Skill 设计/改进 | skill设计师 | 整合设计结果到可用 Skill |
 
 **规则**：调用后必须整合，不要直接转述。
 
